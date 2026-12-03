@@ -1,0 +1,17 @@
+{
+	"name": "Ghadir",
+	"role": "piyadeh",
+	"color": "white",
+	"attributes": {
+		"health": 1,
+		"attack": 1,
+		"armor": 1,
+		"intelligence": 1,
+		"dexterity": 1,
+		"stamina": 2
+	},
+	"maneuvers": ["Rochade"],
+	"setting": {
+		"name": "Eransahr"
+	}
+}

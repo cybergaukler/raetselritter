@@ -1,0 +1,113 @@
+{
+  "number": 1,
+  "name": "The path of Arash",
+  "access": "free",
+  "setting": {
+    "name": "Eransahr"
+  },
+  "pages": [
+    {
+      "name": "Leaving the monastery",
+      "number": 1,
+      "narration": [
+        {
+          "text": "Arash leaves the monastery to find a way to save his people from the drought.",
+          "image": "https://picsum.photos/200/300",
+          "narration": "Arash leaves the monastery to find a way to save his people from the drought.",
+          "duration": "10s"
+        },
+        {
+          "text": "Arash meets a group of travelers who tell him about a hidden oasis.",
+          "image": "https://picsum.photos/200/300",
+          "duration": "10s",
+          "encounters": [
+            "First Fight"
+          ]
+        }
+      ]
+    }
+  ],
+  "encounters": [
+    {
+      "name": "first Fight",
+      "recall": false,
+      "tutorial": {
+        "name": "This is a tutorial introduces basic movement, maneuvers and combat mechanics.",
+        "slides": [
+          {
+            "number": "1",
+            "text": "Changing the boards perspective",
+            "image": "https://picsum.photos/200/300"
+          },
+          {
+            "number": "2",
+            "text": "Moving the character",
+            "image": "https://picsum.photos/200/300"
+          },
+          {
+            "number": "3",
+            "text": "Character Attributes",
+            "image": "https://picsum.photos/200/300"
+          },
+          {
+            "number": "4",
+            "text": "Attacking the enemy",
+            "image": "https://picsum.photos/200/300"
+          }
+        ]
+      },
+      "players": {
+        "white": [
+          {
+            "name": "H1"
+          }
+        ],
+        "black": [
+          {
+            "name": "C1"
+          }
+        ]
+      },
+      "board": {
+        "shape": [
+          "800000000",
+          "700000000",
+          "600011000",
+          "500011000",
+          "400011000",
+          "300011000",
+          "200000000",
+          "100000000",
+          " abcdefgh"
+        ],
+        "setup": {
+          "d4": {
+            "character": {
+              "color": "white",
+              "role": "shah"
+            },
+            "owner": "H1",
+            "cursor": true
+          },
+          "d3": {
+            "character": {
+              "color": "white",
+              "role": "piyade"
+            },
+            "owner": "H1"
+          },
+          "d6": {
+            "character": {
+              "color": "black",
+              "role": "shah"
+            },
+            "owner": "C1"
+          }
+        }
+      },
+      "environment": {
+        "name": "Ruins of the monastery"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "Nesrin",
+	"role": "asp",
+	"color": "white",
+	"attributes": {
+		"health": 1,
+		"attack": 1,
+		"armor": 0,
+		"intelligence": 2,
+		"dexterity": 3,
+		"stamina": 2
+	},
+	"maneuvers": [],
+	"setting": {
+		"name": "Eransahr"
+	}
+}

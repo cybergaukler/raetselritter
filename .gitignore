@@ -1,0 +1,70 @@
+# Ignore Mac finder files
+.DS_Store
+
+# Ignore the raw files like blender models and ai generated images
+.raw
+# Ignore the kubernetes folder
+.github/k8s
+
+# Dependency directories
+node_modules/
+
+# dotenv environment variable files
+.env
+.env.development
+.env.development.local
+.env.test.local
+.env.production
+.env.production.local
+.env.local
+
+# Frontend build and tooling outputs
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+# Node modules
+# Dist directory
+dist/
+# Production build output
+build/
+jspm_packages/
+# TypeScript cache
+*.tsbuildinfo
+# Vite cache
+.vite/
+# Vue specific
+*.local
+*.env.local
+*.env.*.local
+# Editor directories and files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# MacOS specific
+# Linux specific
+*.swp
+# Test output
+coverage/
+*.lcov
+# Temporary files
+*.tmp
+*.temp
+# Babel cache
+.cache/
+# Linting cache
+.eslintcache
+# Log files
+*.log
+# Local environment

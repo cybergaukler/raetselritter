@@ -1,0 +1,17 @@
+{
+	"name": "Alfil",
+	"role": "alfil",
+	"color": "white",
+	"attributes": {
+		"health": 1,
+		"attack": 1,
+		"armor": 1,
+		"intelligence": 1,
+		"dexterity": 1,
+		"stamina": 1
+	},
+	"maneuvers": [],
+	"setting": {
+		"name": "Eransahr"
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"name": "---",
+	"role": "rukh",
+	"color": "black",
+	"attributes": {
+		"health": 2,
+		"attack": 1,
+		"armor": 0,
+		"intelligence": 0,
+		"dexterity": 1,
+		"stamina": 1
+	},
+	"maneuvers": [],
+	"setting": {
+		"name": "Eransahr"
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"name": "---",
+	"role": "piyadeh",
+	"color": "black",
+	"attributes": {
+		"health": 1,
+		"attack": 1,
+		"armor": 1,
+		"intelligence": 0,
+		"dexterity": 1,
+		"stamina": 2
+	},
+	"maneuvers": [],
+	"setting": {
+		"name": "Eransahr"
+	}
+}

@@ -1,0 +1,34 @@
+{
+  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "name": "tutorial#2",
+  "board": {
+    "shape": [
+      "00000000",
+      "00000000",
+      "00111100",
+      "00111100",
+      "00111100",
+      "00111100",
+      "00000000",
+      "00000000"
+    ],
+    "setup": {
+      "23": { "role": "wazir", "color": "white", "owner": "H1" },
+      "24": { "role": "shah", "color": "white", "owner": "H1", "cursor": true },
+      "33": { "role": "piyade", "color": "white", "owner": "H1" },
+      "34": { "role": "piyade", "color": "white", "owner": "H1" },
+      "52": { "role": "asb", "color": "black", "owner": "C1" },
+      "53": { "role": "wazir", "color": "black", "owner": "C1" },
+      "54": { "role": "shah", "color": "black", "owner": "C1" },
+      "55": { "role": "asb", "color": "black", "owner": "C1" }
+    }
+  },
+  "environment": {
+    "name": "oasis"
+  },
+  "onwer": {
+    "id": "s5f45c1s5d1sc"
+  },
+  "dateCreated": "2024-01-01",
+  "dateUpdated": "2024-01-21"
+}

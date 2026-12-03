@@ -1,0 +1,34 @@
+{
+  "id": "2f47d3a8-9b24-4e98-b48c-86674ea91c6c",
+  "name": "origins#1",
+  "board": {
+    "shape": [
+      "00000000",
+      "00000000",
+      "00111100",
+      "00111100",
+      "00111100",
+      "00111100",
+      "00000000",
+      "00000000"
+    ],
+    "setup": {
+      "23": { "role": "wazir", "color": "white", "owner": "H1", "name": "Elaheh" },
+      "24": { "role": "shah", "color": "white", "owner": "H1", "name": "Arash", "cursor": true },
+      "33": { "role": "piyade", "color": "white", "owner": "H1", "name": "Ghadir" },
+      "34": { "role": "piyade", "color": "white", "owner": "H1", "name": "Davar" },
+      "52": { "role": "asb", "color": "black", "owner": "C1" },
+      "53": { "role": "wazir", "color": "black", "owner": "C1" },
+      "54": { "role": "shah", "color": "black", "owner": "C1" },
+      "55": { "role": "asb", "color": "black", "owner": "C1" }
+    }
+  },
+  "environment": {
+    "name": "oasis"
+  },
+  "onwer": {
+    "id": "s5f45c1s5d1sc"
+  },
+  "dateCreated": "2024-01-01",
+  "dateUpdated": "2024-01-21"
+}

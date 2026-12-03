@@ -1,0 +1,107 @@
+{
+	"scenario": "origins",
+	"characters": [
+		{
+			"id": "s5f45c1s5d1sc",
+			"name": "Arash",
+			"role": "shah",
+			"color": "white",
+			"attributes": {
+				"str": 1,
+				"dex": 2,
+				"con": 1,
+				"int": 4,
+				"wis": 3,
+				"health": 1,
+				"attack": 0,
+				"defense": 0
+			},
+			"maneuvers": ["defensive tactics"]
+		},
+		{
+			"id": "s5f45c1s5d1sc",
+			"name": "Elaheh",
+			"role": "wazir",
+			"color": "white",
+			"attributes": {
+				"str": 2,
+				"dex": 4,
+				"con": 1,
+				"int": 3,
+				"wis": 2,
+				"health": 1,
+				"attack": 1,
+				"defense": 0
+			},
+			"maneuvers": ["Rochade", "night sky walk"]
+		},
+		{
+			"id": "s5f45c1s5d1sc",
+			"name": "Ghadir",
+			"role": "piyade",
+			"color": "white",
+			"attributes": {
+				"str": 3,
+				"dex": 3,
+				"con": 1,
+				"int": 1,
+				"wis": 1,
+				"health": 1,
+				"attack": 1,
+				"defense": 1
+			},
+			"maneuvers": ["Rochade"]
+		},
+		{
+			"id": "s5f45c1s5d1sc",
+			"name": "---",
+			"role": "shah",
+			"color": "black",
+			"attributes": {
+				"str": 1,
+				"dex": 2,
+				"con": 1,
+				"int": 4,
+				"wis": 3,
+				"health": 1,
+				"attack": 0,
+				"defense": 0
+			},
+			"maneuvers": ["defensive tactics"]
+		},
+		{
+			"id": "s5f45c1s5d1sc",
+			"name": "---",
+			"role": "wazir",
+			"color": "black",
+			"attributes": {
+				"str": 2,
+				"dex": 4,
+				"con": 1,
+				"int": 3,
+				"wis": 2,
+				"health": 1,
+				"attack": 1,
+				"defense": 0
+			},
+			"maneuvers": ["Rochade", "night sky walk"]
+		},
+		{
+			"id": "s5f45c1s5d1sc",
+			"name": "---",
+			"role": "asb",
+			"color": "black",
+			"attributes": {
+				"str": 2,
+				"dex": 5,
+				"con": 1,
+				"int": 2,
+				"wis": 2,
+				"health": 1,
+				"attack": 1,
+				"defense": 0
+			},
+			"maneuvers": ["rage", "Rochade", "ladder"]
+		}
+	]
+}

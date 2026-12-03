@@ -1,0 +1,17 @@
+{
+	"name": "Elaheh",
+	"role": "wazir",
+	"color": "white",
+	"attributes": {
+		"health": 1,
+		"attack": 1,
+		"armor": 1,
+		"intelligence": 2,
+		"dexterity": 2,
+		"stamina": 3
+	},
+	"maneuvers": [],
+	"setting": {
+		"name": "Eransahr"
+	}
+}

@@ -1,0 +1,32 @@
+{
+  "scenario": "origins",
+  "issue": "1",
+  "chapters": [
+    {
+      "id": "s5f45c1s5d1sc",
+      "name": "Leaving the monastery",
+      "panels": [
+        {
+          "number": "1",
+          "text": "Arash leaves the monastery to find a way to save his people from the drought.",
+          "image": "https://picsum.photos/200/300",
+          "narration": "Arash leaves the monastery to find a way to save his people from the drought.",
+          "duration": "10s"
+        },
+        {
+          "number": "2",
+          "text": "Arash meets a group of travelers who tell him about a hidden oasis.",
+          "image": "https://picsum.photos/200/300",
+          "duration": "10s",
+          "fights": [
+            {
+              "id": "2f47d3a8-9b24-4e98-b48c-86674ea91c6c",
+              "name": "origins#1#1",
+              "board": "https://picsum.photos/200/300"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
